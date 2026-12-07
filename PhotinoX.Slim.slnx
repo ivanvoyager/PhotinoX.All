@@ -25,6 +25,7 @@
     <Project Path="PhotinoX/Samples/CustomSchemes/CustomSchemes.csproj" />
     <Project Path="PhotinoX/Samples/DialogsDemo/DialogsDemo.csproj" />
     <Project Path="PhotinoX/Samples/HelloWorld/HelloWorld.csproj" />
+    <Project Path="PhotinoX/Samples/MenuDemo/MenuDemo.csproj" />
     <Project Path="PhotinoX/Samples/NavigationPolicyDemo/NavigationPolicyDemo.csproj" />
     <Project Path="PhotinoX/Samples/NotificationDiagnostics/NotificationDiagnostics.csproj" />
     <Project Path="PhotinoX/Samples/RuntimeDiagnostics/RuntimeDiagnostics.csproj" />
