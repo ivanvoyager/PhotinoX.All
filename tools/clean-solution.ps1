@@ -1,7 +1,7 @@
 Set-Location "$PSScriptRoot/.."
 
 $dirs = Get-ChildItem -Recurse -Directory |
-  Where-Object { $_.Name -in @('bin','obj','ARM64','x64') }
+  Where-Object { $_.Name -in @('bin','obj','obj-fluent','ARM64','x64') }
 
 foreach ($d in $dirs) {
     Write-Host "Removing: $($d.FullName)"
