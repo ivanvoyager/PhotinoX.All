@@ -10,6 +10,7 @@ This repository contains the main PhotinoX repositories as Git submodules and is
 
 - [**PhotinoX.Native**](https://github.com/ivanvoyager/PhotinoX.Native) - native WebView host binaries for Windows, macOS, and Linux.
 - [**PhotinoX**](https://github.com/ivanvoyager/PhotinoX) - managed .NET wrapper around the native layer.
+- [**PhotinoX.Cpp**](https://github.com/ivanvoyager/PhotinoX.Cpp) - C++ application framework over the native layer.
 - [**PhotinoX.App**](https://github.com/ivanvoyager/PhotinoX.App) - application composition layer.
 - [**PhotinoX.Blazor**](https://github.com/ivanvoyager/PhotinoX.Blazor) - Blazor integration.
 - [**PhotinoX.Server**](https://github.com/ivanvoyager/PhotinoX.Server) - optional local static-file server.
