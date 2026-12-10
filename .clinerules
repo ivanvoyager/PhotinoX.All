@@ -1,0 +1,30 @@
+# Pull requests
+
+Applies to the PR title and body of every repository in this workspace.
+
+## Title
+
+Native menu work follows the staged naming used for stage 1 and 2:
+
+```
+Native menu: <what this stage does> (stage N)
+```
+
+Examples already merged:
+
+```
+Native menu: macOS default menu and NSApplication ownership (stage 1)
+Native menu: ABI contract and model-driven menus on macOS (stage 2)
+Native menu: Windows backend and shared menu model (stage 3)
+```
+
+Other work: a short noun phrase describing the change, no conventional-commit prefix.
+
+## Body
+
+- **No artificial line breaks.** Do not hard-wrap paragraphs to a column width. Write a whole
+  sentence on one line and let the renderer wrap it; break lines only between paragraphs, list
+  items, headings and code blocks.
+- Same rule inside comments and commit messages: do not wrap text by length.
+- Prose stays readable for a human reviewer: what changed, how it was verified, on which platform,
+  and what is deliberately out of scope. No CI logs, no restating the diff.
