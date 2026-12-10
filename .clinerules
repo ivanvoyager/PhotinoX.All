@@ -22,9 +22,5 @@ Other work: a short noun phrase describing the change, no conventional-commit pr
 
 ## Body
 
-- **No artificial line breaks.** Do not hard-wrap paragraphs to a column width. Write a whole
-  sentence on one line and let the renderer wrap it; break lines only between paragraphs, list
-  items, headings and code blocks.
-- Same rule inside comments and commit messages: do not wrap text by length.
-- Prose stays readable for a human reviewer: what changed, how it was verified, on which platform,
-  and what is deliberately out of scope. No CI logs, no restating the diff.
+- **No artificial line breaks.** Do not hard-wrap paragraphs to a column width. Write a whole sentence on one line and let the renderer wrap it; break lines only between paragraphs, list items, headings and code blocks.
+- Prose stays readable for a human reviewer: what changed, how it was verified, on which platform, and what is deliberately out of scope. No CI logs, no restating the diff.
