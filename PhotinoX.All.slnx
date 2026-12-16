@@ -45,6 +45,7 @@
   </Folder>
   <Folder Name="/PhotinoX/Samples/">
     <Project Path="PhotinoX/Samples/ChromelessDragResizeDemo/ChromelessDragResizeDemo.csproj" />
+    <Project Path="PhotinoX/Samples/ChromelessMenuDemo/ChromelessMenuDemo.csproj" />
     <Project Path="PhotinoX/Samples/CustomSchemes/CustomSchemes.csproj" />
     <Project Path="PhotinoX/Samples/DialogsDemo/DialogsDemo.csproj" />
     <Project Path="PhotinoX/Samples/HelloWorld/HelloWorld.csproj" />
