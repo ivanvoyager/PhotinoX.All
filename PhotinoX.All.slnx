@@ -26,6 +26,7 @@
     <Project Path="PhotinoX.Blazor/Samples/Photino.Blazor.MultiWindowSample/Photino.Blazor.MultiWindowSample.csproj" />
     <Project Path="PhotinoX.Blazor/Samples/Photino.Blazor.NativeAOT/Photino.Blazor.NativeAOT.csproj" />
     <Project Path="PhotinoX.Blazor/Samples/Photino.Blazor.Sample/Photino.Blazor.Sample.csproj" />
+    <Project Path="PhotinoX.Blazor/Samples/SmokeTests/SmokeTests.csproj" />
     <Project Path="PhotinoX.Blazor/Samples/UrlLoadingDemo/UrlLoadingDemo.csproj" />
   </Folder>
   <Folder Name="/Native/">
@@ -42,6 +43,7 @@
     <Project Path="PhotinoX/Photino.NET/PhotinoX.csproj">
       <BuildDependency Project="PhotinoX.Native/Photino.Native/Photino.Native.vcxproj" />
     </Project>
+    <Project Path="PhotinoX/tests/PhotinoX.Tests.csproj" />
   </Folder>
   <Folder Name="/PhotinoX/Samples/">
     <Project Path="PhotinoX/Samples/ChromelessDragResizeDemo/ChromelessDragResizeDemo.csproj" />
@@ -50,6 +52,7 @@
     <Project Path="PhotinoX/Samples/DialogsDemo/DialogsDemo.csproj" />
     <Project Path="PhotinoX/Samples/HelloWorld/HelloWorld.csproj" />
     <Project Path="PhotinoX/Samples/MenuDemo/MenuDemo.csproj" />
+    <Project Path="PhotinoX/Samples/NavigationHistorySmoke/NavigationHistorySmoke.csproj" />
     <Project Path="PhotinoX/Samples/NavigationPolicyDemo/NavigationPolicyDemo.csproj" />
     <Project Path="PhotinoX/Samples/NotificationDiagnostics/NotificationDiagnostics.csproj" />
     <Project Path="PhotinoX/Samples/RuntimeDiagnostics/RuntimeDiagnostics.csproj" />
