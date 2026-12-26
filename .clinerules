@@ -24,3 +24,13 @@ Other work: a short noun phrase describing the change, no conventional-commit pr
 
 - **No artificial line breaks.** Do not hard-wrap paragraphs to a column width. Write a whole sentence on one line and let the renderer wrap it; break lines only between paragraphs, list items, headings and code blocks.
 - Prose stays readable for a human reviewer: what changed, how it was verified, on which platform, and what is deliberately out of scope. No CI logs, no restating the diff.
+
+# Performance
+
+Code in the hot path is performance oriented from the first draft: hot path means code that runs per web message, per native event, per render or per request, not once at startup.
+
+- Gate expensive work with cheap checks. Prefix, length, flag and type checks run first; JSON parsing, reflection, regular expressions, string formatting and serialization run only for the rare case that matched.
+- Keep the common case allocation-free where practical: no LINQ, no closures, no boxing, no iterator allocation, no intermediate strings in per-message and per-event paths.
+- Compose constant strings as `const` with interpolation (`$"{Prefix}...{Name}"`) instead of `+` chains, and keep the pieces named once.
+- Separate recognizing an input (cheap, must never fail) from interpreting its content (may fail); a content failure of a recognized control input must not turn into a transport or lifecycle error.
+- State the per-call cost in the change description when a hot path is touched.
